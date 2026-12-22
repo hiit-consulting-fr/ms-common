@@ -78,7 +78,7 @@
 
     <!-- Plugin versions -->
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
-    <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
+    <maven-source-plugin.version>3.5.0</maven-source-plugin.version>
   </properties>
 
   <modules>
